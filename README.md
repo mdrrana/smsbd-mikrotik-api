@@ -20,4 +20,4 @@ Official MikroTik RouterOS automation script for **[SMSBD.Asia](https://smsbd.as
 ### 📋 MikroTik CLI Example
 
 
-Maintained by [mdrrana.dev](https://mdrrana.dev) & [FiberNox Engineering](https://fibernox.com).
+Maintained by [mdrrana.dev](https://mdrrana.dev) & [FiberNox Engineering](https://fibernox.com)
