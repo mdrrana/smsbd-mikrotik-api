@@ -8,6 +8,8 @@ Official MikroTik RouterOS automation script for **[SMSBD.Asia](https://smsbd.as
 * 📱 **SMS Platform:** [https://smsbd.asia](https://smsbd.asia)
 * 📡 **ISP ERP Solution:** [https://fibernox.com](https://fibernox.com)
 * ☁️ **High-Speed Cloud Hosting:** [https://jinix.cloud](https://jinix.cloud)
+* 🛍️ **Free eCommerce Store (free lifetime subdomain):** [https://dokaan.shop](https://dokaan.shop)
+* 🪪 **Free Bio-Link & Portfolio (free lifetime subdomain):** [https://aami.bio](https://aami.bio)
 
 ---
 
