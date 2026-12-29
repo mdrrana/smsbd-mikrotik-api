@@ -10,6 +10,7 @@ Official MikroTik RouterOS automation script for **[SMSBD.Asia](https://smsbd.as
 * ☁️ **High-Speed Cloud Hosting:** [https://jinix.cloud](https://jinix.cloud)
 * 🛍️ **Free eCommerce Store (free lifetime subdomain):** [https://dokaan.shop](https://dokaan.shop)
 * 🪪 **Free Bio-Link & Portfolio (free lifetime subdomain):** [https://aami.bio](https://aami.bio)
+* 🇧🇩 **আইএসপি বিলিং সফটওয়্যার বাংলাদেশ (বাংলা গাইড):** [https://fibernox.com/tools/isp-billing-software-bangladesh-bn.html](https://fibernox.com/tools/isp-billing-software-bangladesh-bn.html)
 
 ---
 
