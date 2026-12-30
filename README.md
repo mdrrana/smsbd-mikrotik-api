@@ -11,6 +11,7 @@ Official MikroTik RouterOS automation script for **[SMSBD.Asia](https://smsbd.as
 * 🛍️ **Free eCommerce Store (free lifetime subdomain):** [https://dokaan.shop](https://dokaan.shop)
 * 🪪 **Free Bio-Link & Portfolio (free lifetime subdomain):** [https://aami.bio](https://aami.bio)
 * 🇧🇩 **আইএসপি বিলিং সফটওয়্যার বাংলাদেশ (বাংলা গাইড):** [https://fibernox.com/tools/isp-billing-software-bangladesh-bn.html](https://fibernox.com/tools/isp-billing-software-bangladesh-bn.html)
+* 🔌 **মাইক্রোটিক পিপিপিওই (PPPoE) বিলিং সফটওয়্যার বাংলাদেশ:** [https://fibernox.com/tools/mikrotik-pppoe-billing-software-bangladesh.html](https://fibernox.com/tools/mikrotik-pppoe-billing-software-bangladesh.html) — RouterOS v6/v7 API সিঙ্ক, সাব-সেকেন্ড অটো-কাট, ~৩ সেকেন্ডে বিকাশ/নগদ রিকানেক্ট, ফিক্সড টিয়ার ৳৯০০–৳৬,৯০০/মাস
 
 ---
 
